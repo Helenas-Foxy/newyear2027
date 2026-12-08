@@ -45,7 +45,36 @@ h1{font-size:34px;line-height:1.05}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink);box-shadow:none;margin-top:10px}
 .btn:focus-visible,.tab:focus-visible,.chk:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 
-/* ---------- 1. Дом ---------- */
+/* ---------- 1. Акт ---------- */
+.sheet{position:relative;background:var(--paper);border:2px solid var(--ink);padding:18px 16px 22px;overflow:hidden}
+.sheet-h{font-size:22px;text-align:center;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:10px}
+.obj{font-size:14px;margin-bottom:2px}
+#actRows{list-style:none;margin-top:12px;border-top:1px solid var(--line)}
+#actRows li{padding:10px 0;border-bottom:1px solid var(--line);min-height:62px}
+#actRows .what{font-size:14px;color:var(--muted)}
+#actRows .res{font-weight:700;font-size:15px;color:var(--ok);margin-top:2px;visibility:hidden}
+#actRows li.done .res{visibility:visible}
+.stamp{position:absolute;right:10px;bottom:16px;border:4px solid var(--red);color:var(--red);padding:6px 14px;font-size:30px;line-height:1;text-align:center;border-radius:6px;transform:rotate(-9deg) scale(1.8);opacity:0;pointer-events:none;background:color-mix(in srgb,var(--paper) 82%,transparent)}
+.stamp small{display:block;font-family:system-ui,sans-serif;font-stretch:normal;font-size:12px;font-weight:700;margin-top:4px;letter-spacing:0}
+.stamp.show{opacity:1;transform:rotate(-9deg) scale(1);transition:transform .25s cubic-bezier(.3,1.6,.5,1),opacity .15s}
+.sign{margin-top:16px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:10px}
+.sign span{border-top:1px solid var(--ink);padding-top:3px;flex:1}
+
+/* ---------- 2. Чек-лист ---------- */
+#chkList{list-style:none;display:flex;flex-direction:column;gap:10px}
+.chk{width:100%;text-align:left;font:inherit;background:var(--paper);border:2px solid var(--ink);padding:12px 14px;border-radius:4px;color:var(--ink);cursor:pointer;display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start}
+.box{width:26px;height:26px;border:2px solid var(--ink);border-radius:3px;display:grid;place-items:center;font-weight:800;color:transparent;background:var(--bg)}
+.chk.done .box{background:var(--yellow);color:var(--on-yellow)}
+.chk .t{font-weight:700}
+.chk .w{grid-column:2;font-size:14px;color:var(--muted);display:none}
+.chk.done .w{display:block}
+.prog{height:8px;background:var(--line);border-radius:4px;margin:0 0 14px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--yellow);transition:width .3s}
+.count{font-size:13px;color:var(--muted);margin-bottom:6px}
+.final{display:none;margin-top:14px;padding:16px;background:var(--yellow);color:var(--on-yellow);border:2px solid var(--on-yellow);border-radius:4px;font-size:20px;text-align:center}
+.final.show{display:block}
+
+/* ---------- 3. Дом ---------- */
 .site{position:relative;height:340px;display:flex;align-items:flex-end;justify-content:center;border-bottom:6px solid var(--ink);background:var(--paper);border:2px solid var(--ink);overflow:hidden}
 .ground{position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(90deg,var(--ink) 0 18px,var(--wall) 18px 36px)}
 .house{display:flex;flex-direction:column-reverse;width:230px;margin-bottom:14px;position:relative}
@@ -62,7 +91,7 @@ h1{font-size:34px;line-height:1.05}
 .cap b{display:block;font-size:13px;color:var(--muted);font-weight:700}
 .cap p{font-size:16px;margin-top:2px}
 
-/* ---------- 2. Дефекты ---------- */
+/* ---------- 4. Дефекты ---------- */
 .card{background:var(--paper);border:2px solid var(--ink);padding:16px;min-height:220px;display:flex;flex-direction:column;gap:12px;justify-content:center}
 .card .lab{font-size:13px;font-weight:700}
 .card .bad .lab{color:var(--red)}
@@ -74,35 +103,6 @@ h1{font-size:34px;line-height:1.05}
 @keyframes pop{from{transform:scale(.97);opacity:.4}to{transform:none;opacity:1}}
 .toast{font-size:13px;color:var(--muted);min-height:20px;margin-top:8px;text-align:center}
 
-/* ---------- 3. Акт ---------- */
-.sheet{position:relative;background:var(--paper);border:2px solid var(--ink);padding:18px 16px 22px;overflow:hidden}
-.sheet-h{font-size:22px;text-align:center;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:10px}
-.obj{font-size:14px;margin-bottom:2px}
-#actRows{list-style:none;margin-top:12px;border-top:1px solid var(--line)}
-#actRows li{padding:10px 0;border-bottom:1px solid var(--line);min-height:62px}
-#actRows .what{font-size:14px;color:var(--muted)}
-#actRows .res{font-weight:700;font-size:15px;color:var(--ok);margin-top:2px;visibility:hidden}
-#actRows li.done .res{visibility:visible}
-.stamp{position:absolute;right:10px;bottom:16px;border:4px solid var(--red);color:var(--red);padding:6px 14px;font-size:30px;line-height:1;text-align:center;border-radius:6px;transform:rotate(-9deg) scale(1.8);opacity:0;pointer-events:none;background:color-mix(in srgb,var(--paper) 82%,transparent)}
-.stamp small{display:block;font-family:system-ui,sans-serif;font-stretch:normal;font-size:12px;font-weight:700;margin-top:4px;letter-spacing:0}
-.stamp.show{opacity:1;transform:rotate(-9deg) scale(1);transition:transform .25s cubic-bezier(.3,1.6,.5,1),opacity .15s}
-.sign{margin-top:16px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:10px}
-.sign span{border-top:1px solid var(--ink);padding-top:3px;flex:1}
-
-  /* ---------- 4. Чек-лист ---------- */
-#chkList{list-style:none;display:flex;flex-direction:column;gap:10px}
-.chk{width:100%;text-align:left;font:inherit;background:var(--paper);border:2px solid var(--ink);padding:12px 14px;border-radius:4px;color:var(--ink);cursor:pointer;display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start}
-.box{width:26px;height:26px;border:2px solid var(--ink);border-radius:3px;display:grid;place-items:center;font-weight:800;color:transparent;background:var(--bg)}
-.chk.done .box{background:var(--yellow);color:var(--on-yellow)}
-.chk .t{font-weight:700}
-.chk .w{grid-column:2;font-size:14px;color:var(--muted);display:none}
-.chk.done .w{display:block}
-.prog{height:8px;background:var(--line);border-radius:4px;margin:0 0 14px;overflow:hidden}
-.prog i{display:block;height:100%;width:0;background:var(--yellow);transition:width .3s}
-.count{font-size:13px;color:var(--muted);margin-bottom:6px}
-.final{display:none;margin-top:14px;padding:16px;background:var(--yellow);color:var(--on-yellow);border:2px solid var(--on-yellow);border-radius:4px;font-size:20px;text-align:center}
-.final.show{display:block}
-  
 /* ---------- Навигация ---------- */
 nav{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:2px solid var(--ink);z-index:5}
 .tabs{max-width:480px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
@@ -125,31 +125,8 @@ nav{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:2p
     </div>
 </header>
 
-<!-- 1. Дом -->
-<section class="view on" id="v-house" aria-labelledby="t-house">
-  <h2 class="disp" id="t-house">Строим праздник</h2>
-  <p class="lead">Достраивайте этажи, на каждом своё пожелание.</p>
-  <div class="site">
-    <div class="house" id="house"></div>
-    <div class="ground"></div>
-  </div>
-  <div class="cap" aria-live="polite"><b id="capT">Стройплощадка готова</b><p id="capP">Нажмите кнопку, чтобы залить фундамент.</p></div>
-  <button class="btn" id="houseBtn">Залить фундамент</button>
-  <button class="btn ghost" id="houseReset" hidden>Начать стройку заново</button>
-</section>
-
-<!-- 2. Дефекты -->
-<section class="view" id="v-def" aria-labelledby="t-def">
-  <h2 class="disp" id="t-def">Устраняем дефекты</h2>
-  <p class="lead">Находим «дефект» и превращаем его в пожелание.</p>
-  <div class="card" id="defCard"><p class="empty">Нажмите «Найти дефект», чтобы начать осмотр.</p></div>
-  <button class="btn" id="defBtn">Найти дефект</button>
-  <button class="btn ghost" id="defShare" hidden>Отправить коллегам</button>
-  <div class="toast" id="toast" aria-live="polite"></div>
-</section>  
-  
-  <!-- 3. Акт приёмки -->
-<section class="view" id="v-act" aria-labelledby="t-act">
+<!-- 1. Акт приёмки -->
+<section class="view on" id="v-act" aria-labelledby="t-act">
   <h2 class="disp" id="t-act">Акт приёма-передачи</h2>
   <p class="lead">Проведите осмотр и получите заключение.</p>
   <div class="sheet">
@@ -163,7 +140,7 @@ nav{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:2p
   <button class="btn" id="actBtn">Начать осмотр</button>
 </section>
 
-<!-- 4. Чек-лист -->
+<!-- 2. Чек-лист -->
 <section class="view" id="v-chk" aria-labelledby="t-chk">
   <h2 class="disp" id="t-chk">Чек-лист года</h2>
   <p class="lead">Отметьте все пункты и под каждым появится пожелание.</p>
@@ -173,12 +150,35 @@ nav{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:2p
   <div class="final disp" id="chkFinal"><span class="greet"></span><br>Все пункты выполнены.</div>
 </section>
 
+<!-- 3. Дом -->
+<section class="view" id="v-house" aria-labelledby="t-house">
+  <h2 class="disp" id="t-house">Строим праздник</h2>
+  <p class="lead">Достраивайте этажи, на каждом своё пожелание.</p>
+  <div class="site">
+    <div class="house" id="house"></div>
+    <div class="ground"></div>
+  </div>
+  <div class="cap" aria-live="polite"><b id="capT">Стройплощадка готова</b><p id="capP">Нажмите кнопку, чтобы залить фундамент.</p></div>
+  <button class="btn" id="houseBtn">Залить фундамент</button>
+  <button class="btn ghost" id="houseReset" hidden>Начать стройку заново</button>
+</section>
+
+<!-- 4. Дефекты -->
+<section class="view" id="v-def" aria-labelledby="t-def">
+  <h2 class="disp" id="t-def">Устраняем дефекты</h2>
+  <p class="lead">Находим «дефект» и превращаем его в пожелание.</p>
+  <div class="card" id="defCard"><p class="empty">Нажмите «Найти дефект», чтобы начать осмотр.</p></div>
+  <button class="btn" id="defBtn">Найти дефект</button>
+  <button class="btn ghost" id="defShare" hidden>Отправить коллегам</button>
+  <div class="toast" id="toast" aria-live="polite"></div>
+</section>
+
 <nav aria-label="Варианты открытки">
   <div class="tabs" role="tablist">
-    <button class="tab" role="tab" aria-selected="true" data-v="v-act">Дом</button>
-    <button class="tab" role="tab" aria-selected="false" data-v="v-chk">Дефекты</button>
-    <button class="tab" role="tab" aria-selected="false" data-v="v-house">Акт ПП</button>
-    <button class="tab" role="tab" aria-selected="false" data-v="v-def">Чек-лист</button>
+    <button class="tab" role="tab" aria-selected="true" data-v="v-act">Акт ПП</button>
+    <button class="tab" role="tab" aria-selected="false" data-v="v-chk">Чек-лист</button>
+    <button class="tab" role="tab" aria-selected="false" data-v="v-house">Дом</button>
+    <button class="tab" role="tab" aria-selected="false" data-v="v-def">Дефекты</button>
   </div>
 </nav>
 <canvas id="cf"></canvas>
