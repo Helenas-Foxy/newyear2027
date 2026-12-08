@@ -122,19 +122,15 @@ nav{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:2p
   <div class="head-in">
     <h1 class="disp">С Новым годом, коллеги!<span class="gname"></span>!</h1>
     <p class="sub">Открытка от Отдела сопровождения продаж. Они же офис Заселения. Они же команда быстрого реагирования.</p>
-    <div class="name-row">
-      <label for="name">Имя именинника (по желанию)</label>
-      <input id="name" type="text" placeholder="Например, Анна" autocomplete="off" maxlength="30">
     </div>
-  </div>
 </header>
 
 <!-- 1. Акт приёмки -->
 <section class="view on" id="v-act" aria-labelledby="t-act">
-  <h2 class="disp" id="t-act">Акт приёмки</h2>
+  <h2 class="disp" id="t-act">Акт приёма-передачи</h2>
   <p class="lead">Проведите осмотр и получите заключение.</p>
   <div class="sheet">
-    <div class="sheet-h disp">Акт приёмки поздравления</div>
+    <div class="sheet-h disp">Акт приёма-передачи поздравления</div>
     <p class="obj">Объект: <b class="nm"></b></p>
     <p class="obj">Дата осмотра: <b id="today"></b></p>
     <ul id="actRows"></ul>
@@ -179,7 +175,7 @@ nav{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:2p
 
 <nav aria-label="Варианты открытки">
   <div class="tabs" role="tablist">
-    <button class="tab" role="tab" aria-selected="true" data-v="v-act">Акт</button>
+    <button class="tab" role="tab" aria-selected="true" data-v="v-act">Акт ПП</button>
     <button class="tab" role="tab" aria-selected="false" data-v="v-chk">Чек-лист</button>
     <button class="tab" role="tab" aria-selected="false" data-v="v-house">Дом</button>
     <button class="tab" role="tab" aria-selected="false" data-v="v-def">Дефекты</button>
